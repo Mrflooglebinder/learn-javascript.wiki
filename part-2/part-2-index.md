@@ -1,0 +1,3 @@
+# The Ultimate JavaScript Mastery Series - `Part 2`
+
+Comming soon...
