@@ -1,3 +1,0 @@
-# JS Mastery Series - `Part 2`
-
-Comming soon...

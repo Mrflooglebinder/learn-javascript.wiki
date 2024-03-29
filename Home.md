@@ -5,6 +5,7 @@ Mixed with some additional notes from self learning & other sources.
 Beyond the course, I will also be creating a wiki purely to also learn how to use the wiki feature in Github while capturing my notes.
 
 ## The Ultimate JavaScript Mastery Series - [`Part 1`](https://github.com/Mrflooglebinder/learn-javascript/wiki/part-1-index)  
+
 ### What is JavaScript?
 
 - JavaScript is a programming language that is used to make web pages interactive.
